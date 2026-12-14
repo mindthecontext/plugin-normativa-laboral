@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.37.0 · 2026-12-14
+
+La consulta de cobertura vuelve a poder leerse: traía la ficha completa de las 790 normas del articulado y pesaba unos 463 mil caracteres, tanto que Claude Code se negaba a leerla. Ahora mide unos 20 mil: cuenta las normas por tipo y, a pedido, dice si una norma está y trae su ficha (por ejemplo «Ley 16.744» o «Estatuto Docente») o lista todas con una línea cada una. Y los artículos muy largos —leyes que traen dentro el texto de otras, como el artículo 1 de la Ley 20.780, de casi 300 mil caracteres— llegan ahora por tramos: la respuesta dice cuánto mide el artículo y desde dónde pedir el siguiente tramo. Antes llegaban enteros y tampoco se podían leer. Sin cambios en los textos, los pronunciamientos ni la búsqueda.
+
+- Herramientas: `buscar`, `buscar_condenas`, `buscar_por_ancla`, `listar_cobertura`, `obtener_ficha`, `ver_articulo`, `ver_cambios`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.36.0 · 2026-11-26
 
 Las respuestas llevan ahora un aviso de licencia en lugar del aviso de uso interno: «Pronunciamientos publicados por la Dirección del Trabajo en www.dt.gob.cl. Licencia de reutilización con la Dirección del Trabajo en trámite.» La cobertura declara la licencia como en trámite. Sin cambios en los textos, los pronunciamientos ni la búsqueda.

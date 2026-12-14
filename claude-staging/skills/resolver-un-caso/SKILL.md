@@ -207,7 +207,7 @@ del 235/8 como vigente se equivoca.
 
 Cuando la respuesta dependa de lo que dice la ley, léela con `ver_articulo`. Trae el **Código del Trabajo**
 («22», «161», «211-B bis», «152 quáter O bis»), el **Código Civil** («1545», «1792-1»), la **Constitución** («19») y
-las leyes que lista `listar_cobertura`: entre ellas la **16.744** (accidentes del trabajo), la **19.378** (atención
+las demás normas del articulado (`listar_cobertura` con `norma` dice si una está): entre ellas la **16.744** (accidentes del trabajo), la **19.378** (atención
 primaria de salud municipal), la **18.883** (funcionarios municipales), la **19.296** (asociaciones de funcionarios), la
 **21.109** (asistentes de la educación), la **19.880** (procedimiento administrativo), el **Estatuto Docente** (su texto
 refundido, el DFL 1 de 1996, con la numeración que citan los dictámenes), la **19.728** (seguro de cesantía), el **DFL 2 de
@@ -242,7 +242,7 @@ Dos límites que se dicen:
   2017. Si el artículo que lees no trata de lo que dicen los pronunciamientos que lo citan, compara con el otro texto antes de
   citarlo, y dilo.
 - **Las demás normas no están**: el DFL 5 de 1993, el DFL 1 de 2005 de Educación, el Decreto 101 de 1918, la Ley 18.620 (la BCN sólo
-  tiene un PDF) y las que la DT cita en menos de tres pronunciamientos (`listar_cobertura` dice cuáles sí hay).
+  tiene un PDF) y las que la DT cita en menos de tres pronunciamientos (`listar_cobertura` con `norma` dice si una está).
   Las leyes que modifican el Código del Trabajo (la 20.940, la 19.759, la 21.220) están con sus propios artículos, no con
   el texto resultante: para éste, `ver_articulo` en el Código.
   `ver_articulo` responde con la lista de las que sí hay. Si la respuesta depende de ellas, **no las completes con conocimiento
