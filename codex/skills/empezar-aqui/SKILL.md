@@ -1,6 +1,6 @@
 ---
 name: empezar-aqui
-description: Orienta a quien acaba de instalar Normativa Laboral y no sabe qué pedirle — «¿qué puedes hacer?», «¿qué sabes de derecho laboral?», «¿me sirve para RRHH?», «¿por dónde empiezo?», «ayuda». Presenta qué resuelve este saber para quien emplea —empleador, RRHH, contador—, con la cobertura consultada en vivo, y dice desde el principio lo que NO cubre, lo que no está verificado y que el acceso es restringido y está en evaluación.
+description: Orienta a quien acaba de instalar Normativa Laboral y no sabe qué pedirle — «¿qué puedes hacer?», «¿qué sabes de derecho laboral?», «¿me sirve para RRHH?», «¿por dónde empiezo?», «ayuda». Presenta qué resuelve este saber para quien emplea —empleador, RRHH, contador—, con la cobertura consultada en vivo, y dice desde el principio lo que NO cubre, lo que no está verificado y que está en beta.
 ---
 
 # Empezar aquí
@@ -18,11 +18,10 @@ Quien trabaja también puede preguntar, y la respuesta es la misma: el criterio 
 Pero el saber está pensado para el lado que tiene que cumplir, no para preparar un juicio: lo litigioso —si un despido
 fue justificado, una tutela, un cobro— lo resuelven los tribunales, y aquí no hay sentencias.
 
-## Acceso restringido y en evaluación
+## En beta, con la licencia en trámite
 
-El corpus sale de dt.gob.cl y **la DT no publica una licencia de reutilización**. Mientras eso se
-resuelve con asesoría legal, este saber se entrega solo por invitación a quienes lo evalúan, y sus
-respuestas indican que la licencia con la Dirección del Trabajo está en trámite. Si alguien que no tiene acceso al saber pregunta, no le
+El corpus sale de dt.gob.cl y **la DT no publica una licencia de reutilización**: la de MindTheContext
+está en trámite, y las respuestas lo indican. El saber está en beta y no lo ha revisado un abogado. Si alguien que no tiene acceso al saber pregunta, no le
 entregues textos completos de los pronunciamientos.
 
 ## Al activarse esta puerta
@@ -72,8 +71,10 @@ encontró, que no es lo mismo que la DT no se haya pronunciado.
   primaria, el decreto 44 de 2024 sobre riesgos laborales y las reformas recientes; la lista exacta la da
   `listar_cobertura`). `ver_articulo` entrega cada artículo en la versión vigente que publica la BCN, con los
   dictámenes que lo citan, y avisa cuando la BCN ya publicó un texto que rige después (la Ley 19.628 reescrita por la 21.719 desde el
-  15-10-2027, el DL 3.500 desde el 01-04-2027, el Código del Trabajo del adulto mayor desde el 01-06-2027): «ESTE ARTÍCULO CAMBIA» o «AÚN NO RIGE». **No está su historia** (el texto que regía antes) **ni las demás normas** —entre ellas
-  el DFL 5 de 1993 y el DFL 1 de 2005 de Educación—: si la respuesta depende de ellas, dilo y remite a Ley Chile. El decreto 54
+  15-10-2027, el DL 3.500 desde el 01-04-2027, el Código del Trabajo del adulto mayor desde el 01-06-2027): «ESTE ARTÍCULO CAMBIA» o «AÚN NO RIGE». Dice también si la ley entera no rige todavía, si hay un
+  cambio publicado que espera un reglamento u otro hecho, y qué anotó la BCN al artículo. El texto se comparó con el de la BCN en la fecha
+  que trae cada respuesta. **No está su historia** (el texto que regía antes) **ni las demás normas** —entre ellas
+  el DFL 1 de 2005 de Educación—: si la respuesta depende de ellas, dilo y remite a Ley Chile. El decreto 54
   de 1969 (comités paritarios) está **derogado desde el 01-02-2025** por el 44: se sirve marcado así.
 - **La vigencia no está declarada; está tipada.** La DT no la publica de forma estructurada, y que un dictamen
   fue reconsiderado **no figura en el documento superado**. Este saber lee del propio corpus lo que otros

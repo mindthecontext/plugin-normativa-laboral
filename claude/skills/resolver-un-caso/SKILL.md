@@ -12,7 +12,7 @@ casos así, bajo qué condición, si sigue en pie, y qué queda fuera.
 
 1. Llama a `listar_cobertura`. Te dice hasta qué fecha llega el corpus, qué años cubre y cuántos
    pronunciamientos son solo resumen. **Es el límite de todo lo que vas a afirmar.**
-2. Recuerda que este corpus es de **acceso restringido y en evaluación** (la DT no publica licencia de reutilización) y que **la vigencia nunca está declarada**. Nada de
+2. Recuerda que este saber está **en beta** (la DT no publica una licencia de reutilización y está en trámite) y que **la vigencia nunca está declarada**. Nada de
    lo que sigue se puede presentar como «la doctrina vigente» sin decir cómo se comprobó.
 
 ## 1 · Si la pregunta ya nombra el artículo, entra por él
@@ -221,14 +221,26 @@ Pasa `norma` («Ley 19.378», «Código Civil», «Constitución») y `transitor
 nombran en palabras («tercero»), pero se pueden pedir en cifras («3»).
 
 Cada artículo viene con cuántos dictámenes del corpus lo citan; para recorrerlos, con su vigencia y por páginas,
-usa `buscar_por_ancla`. `buscar_por_ancla` también llega a normas cuyo texto NO está aquí (el DFL 5 de 1993, el DFL 1 de 2005 de
+usa `buscar_por_ancla`. `buscar_por_ancla` también llega a normas cuyo texto NO está aquí (el DFL 1 de 2005 de
 Educación y las que la DT cita en pocos pronunciamientos): trae lo que la DT pronunció al aplicarlas, aunque no puedas leer el artículo. Y cuando dos dictámenes aplican la misma norma de forma distinta, leer
 el artículo ayuda a exponer la tensión, **pero no la resuelve tú**: preséntala.
 
-Dos límites que se dicen:
+**Lee `advertencias` antes de responder: la primera dice si el texto rige.** Que un artículo esté en la BCN no prueba que se aplique hoy:
 
-- **Es la versión vigente a la fecha de la consulta**, con su `fecha_version`. Si la pregunta es por un hecho pasado y el artículo
-  cambió después, el texto de entonces no está aquí (salvo `texto_anterior`, cuando una versión nueva ya empezó a regir).
+- **La fecha de comprobación es un límite.** El texto se comparó con el de la BCN el día que dice `comprobado_con_la_bcn`; un cambio
+  publicado después no está aquí. Si la respuesta depende de una reforma reciente, dilo y remite a Ley Chile. Si la pregunta es por un
+  hecho pasado y el artículo cambió después, el texto de entonces no está aquí (salvo `texto_anterior`).
+- **Una ley puede estar publicada y no regir**, entera o en parte: `aun_no_rige` y `vigencia_de_la_norma` lo dicen. La Ley 21.719 (datos
+  personales) rige desde el 15-10-2027. La Ley 21.735 (pensiones) rige por partes: su artículo 1 dice 8,5 %, y la tasa de hoy va en
+  `vigencia_de_la_norma.valor_hoy`. Nunca des la cifra del texto sin mirar ese campo.
+- **Hay cambios publicados sin fecha fija**, que esperan un reglamento, un traspaso o un informe: van en `cambio_sin_fecha`, con la
+  explicación de la BCN. El saber no sabe si ese hecho ya ocurrió. Da el texto de hoy, di que hay otro publicado y de qué depende.
+- **Las notas de la BCN (`notas_bcn`) no son ley, y dicen lo que el texto no**: que una regla se prorroga, que se aplica sólo a quienes
+  ingresaron después de una fecha, que los procedimientos ya iniciados siguen con la norma anterior. Léelas antes de afirmar desde
+  cuándo o a quién se aplica un inciso, y cítalas como nota de la BCN. Las que vienen dentro de `cambios_ya_publicados` hablan de ese
+  texto y no del que rige hoy.
+- **Una ley reciente deja en sus transitorios desde cuándo rige cada parte.** Cuando la advertencia los nombra, léelos con
+  `transitorio: true` antes de dar una fecha.
 - **La BCN publica por adelantado lo que va a regir**, y `ver_articulo` lo dice antes que todo lo demás: «ESTE ARTÍCULO CAMBIA» (el
   texto nuevo va en `cambios_ya_publicados`, con la fecha desde la que rige) o «ESTE ARTÍCULO AÚN NO RIGE» (lo agrega una
   modificación futura). Pasa con la Ley 19.628 reescrita por la 21.719 desde el 15-10-2027 (la Ley 21.855 la postergó), el DL 3.500 de la reforma de pensiones
@@ -241,7 +253,7 @@ Dos límites que se dicen:
   ese número de la ley. Caso típico: el feriado del día de elecciones es el artículo 169 de la Ley 18.700 y el 180 de su DFL 2 de
   2017. Si el artículo que lees no trata de lo que dicen los pronunciamientos que lo citan, compara con el otro texto antes de
   citarlo, y dilo.
-- **Las demás normas no están**: el DFL 5 de 1993, el DFL 1 de 2005 de Educación, el Decreto 101 de 1918, la Ley 18.620 (la BCN sólo
+- **Las demás normas no están**: el DFL 1 de 2005 de Educación, la Ley 18.620 (la BCN sólo
   tiene un PDF) y las que la DT cita en menos de tres pronunciamientos (`listar_cobertura` con `norma` dice si una está).
   Las leyes que modifican el Código del Trabajo (la 20.940, la 19.759, la 21.220) están con sus propios artículos, no con
   el texto resultante: para éste, `ver_articulo` en el Código.

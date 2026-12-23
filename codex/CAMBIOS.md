@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.42.0 · 2026-12-23
+
+Dice primero si lo que entrega rige hoy. Una revisión del saber completo contra la BCN, hecha el 23-12-2026, encontró que tres leyes salían como vigentes sin serlo: la 21.719 (datos personales), que rige desde el 15-10-2027; la 21.735 (pensiones), que rige por partes y cuya cotización del empleador es hoy de 3,5 % y no de 8,5 %; y la 18.348 (CONAF), que no ha empezado a regir. Ahora lo dicen al comienzo, y la 21.735 da la tasa que corresponde a la fecha. Cada artículo trae además las notas que le puso la BCN (1.819 artículos de 239 normas), que suelen decir hasta cuándo se prorroga una regla o a quién se aplica. Las 34 normas con cambios publicados que esperan un reglamento u otro hecho traen el texto nuevo y la explicación de la BCN, entre ellas la cuota de 2 % de personas con discapacidad, y cuatro leyes avisan que otra ley ya las deroga. Se suman las versiones con fecha que faltaban, como la jornada de 40 horas de abril de 2028 (artículos 25 a 28, 38 y 88 del Código del Trabajo), y se corrigen tres textos: el artículo 156 del Código del Trabajo salía cortado, y la BCN cambió una palabra en el 46 de la Ley 19.880 y en el 456 bis A del Código Penal. La respuesta dice cuándo se comprobó el texto con la BCN. Límites: el saber no sabe si el hecho del que depende un cambio ya ocurrió; un cambio publicado después de la fecha de comprobación no está; y nadie ha revisado esto como abogado.
+
+- Herramientas: `buscar`, `buscar_condenas`, `buscar_por_ancla`, `listar_cobertura`, `obtener_ficha`, `ver_articulo`, `ver_cambios`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.41.0 · 2026-12-23
 
 La consulta de qué cambió en el saber ya cabe en una respuesta: trae las versiones más nuevas, dice cuántas más antiguas quedan y cómo pedirlas (con «desde»); el registro completo pasaba de los 80 mil caracteres y los clientes que guardan en un archivo lo que pasa de 50 mil no lo entregaban en la conversación. Se actualiza además la capa común de acceso del servicio (de la 1.5.0 a la 1.15.0), que sólo suma avisos para cuando una cuenta alcance sus límites de uso o le falte aceptar los términos; este saber no usa ese cobro, así que nada de eso se activa. Sin cambios en los textos, las fechas, los pronunciamientos ni la búsqueda.
