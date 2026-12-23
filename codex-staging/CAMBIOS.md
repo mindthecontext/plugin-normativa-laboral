@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.41.0 · 2026-12-23
+
+La consulta de qué cambió en el saber ya cabe en una respuesta: trae las versiones más nuevas, dice cuántas más antiguas quedan y cómo pedirlas (con «desde»); el registro completo pasaba de los 80 mil caracteres y los clientes que guardan en un archivo lo que pasa de 50 mil no lo entregaban en la conversación. Se actualiza además la capa común de acceso del servicio (de la 1.5.0 a la 1.15.0), que sólo suma avisos para cuando una cuenta alcance sus límites de uso o le falte aceptar los términos; este saber no usa ese cobro, así que nada de eso se activa. Sin cambios en los textos, las fechas, los pronunciamientos ni la búsqueda.
+
+- Herramientas: `buscar`, `buscar_condenas`, `buscar_por_ancla`, `listar_cobertura`, `obtener_ficha`, `ver_articulo`, `ver_cambios`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.40.0 · 2026-12-23
 
 Trae la versión de la Ley 18.961 (Ley Orgánica Constitucional de Carabineros) que la BCN publica desde el 18-06-2027, por la Ley 21.865: cambian 18 artículos (2 bis, 8, 9, 17, 19, 24, 30, 39, 40, 41, 43, 53, 57, 58, 62, 65, 72 y 72 bis) y se agregan dos (9 ter y 24 bis). Cada uno avisa que cambia, desde cuándo y con qué texto; antes el saber sólo decía que esa versión existía y no la traía. En diez de ellos (30, 39, 41, 43, 57, 58, 62, 65, 72 y 72 bis) la BCN anota que el cambio se aplica sólo al personal que ingrese a la planta de Carabineros desde el 01-01-2027, y que al que ingresó antes se le siguen aplicando las normas anteriores: esa nota sale textual en los avisos del artículo. Límites: el art. 38 no cambia en esta versión, pero su aviso del 01-01-2027 sigue valiendo; el art. 61 sólo suma una nota de la BCN sin cambiar su texto, y no se entrega; el texto del art. 30 trae un punto suelto que viene así de la BCN; el saber no trae las versiones diferidas de otras normas que la BCN anota igual (por ejemplo, las notas de los artículos diferidos del Código del Trabajo); se copiaron del visor de la BCN y se comprobaron contra la página con una huella de cada artículo; sin revisión de un abogado.
