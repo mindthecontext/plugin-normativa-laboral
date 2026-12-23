@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.38.1 · 2026-12-23
+
+Sin cambios en los textos, las fechas ni la búsqueda respecto de la 0.38.0. La verificación automática que corre antes de cada publicación ahora pregunta por las dos correcciones de la 0.38.0 (la reforma de datos personales que rige desde el 15-10-2027 y la Ley 19.496 en su texto refundido): hasta ahora ninguna prueba en vivo las tocaba, y por eso la versión anterior pasó con esos dos errores. Además, el artículo 54 L de la Ley 19.496 ya no sale rotulado «54 L», con dos espacios.
+
+- Herramientas: `buscar`, `buscar_condenas`, `buscar_por_ancla`, `listar_cobertura`, `obtener_ficha`, `ver_articulo`, `ver_cambios`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.38.0 · 2026-12-23
 
 Corrige dos textos que se entregaban como vigentes y no lo eran. La reforma de la Ley 19.628 de datos personales se daba por vigente desde el 01-12-2026: la Ley 21.855 la postergó al 15-10-2027, y también cambió su artículo 30 quáter. La Ley 19.496 del consumidor se servía en su versión de 2021: pasa al texto refundido, con el artículo 15 bis sobre datos personales; en los artículos 3, 9, 17 D y 37 se entregan dos versiones con aviso, porque ninguna publicada está completa.
