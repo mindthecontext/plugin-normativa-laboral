@@ -231,7 +231,7 @@ Dos límites que se dicen:
   cambió después, el texto de entonces no está aquí (salvo `texto_anterior`, cuando una versión nueva ya empezó a regir).
 - **La BCN publica por adelantado lo que va a regir**, y `ver_articulo` lo dice antes que todo lo demás: «ESTE ARTÍCULO CAMBIA» (el
   texto nuevo va en `cambios_ya_publicados`, con la fecha desde la que rige) o «ESTE ARTÍCULO AÚN NO RIGE» (lo agrega una
-  modificación futura). Pasa con la Ley 19.628 reescrita por la 21.719 desde el 01-12-2026, el DL 3.500 de la reforma de pensiones
+  modificación futura). Pasa con la Ley 19.628 reescrita por la 21.719 desde el 15-10-2027 (la Ley 21.855 la postergó), el DL 3.500 de la reforma de pensiones
   desde el 01-04-2027 y el Código del Trabajo del trabajador adulto mayor desde el 01-06-2027, entre otras normas. Si la pregunta
   es por hechos desde esa fecha, usa ese texto y dilo; si es por hoy, usa `texto`; nunca apliques el nuevo a hechos anteriores.
   Otras normas pueden tener versiones diferidas que el saber no leyó: el aviso lo dice cuando la BCN ya anunció una.
