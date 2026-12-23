@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.39.0 · 2026-12-23
+
+Corrige textos que se entregaban como vigentes y no lo eran, hallados al repasar contra la BCN los 778 textos del saber. Diez normas que la BCN dejó de actualizar al refundirlas ahora avisan que su texto no es el vigente y cuál es el refundido: el DFL 153 de 1982 (Universidad de Chile), el DFL 313 de 1960 y las leyes 16.746, 17.235, 17.798, 17.997, 19.039, 19.175 y 19.884, más el DFL 3 de 2006 (Propiedad Industrial), que el DFL 4 de 2022 refundió. Diez artículos de cinco normas que una ley publicada en diciembre modificó traen el texto nuevo: el Código Penal (arts. 289, 290 y el nuevo 290 bis, Ley 21.858), la Ley 18.695 (art. 112) y el DFL 2 de 2017 (arts. 5 y 13), por la Ley 21.861, y la Ley 21.040 (artículos transitorios sexto, octavo y décimo, sobre el calendario y la postergación del traspaso de los servicios de educación, Ley 21.859). En la Ley 18.961 el art. 38 (Ley 21.865) cambia sólo para el personal que ingrese a Carabineros desde el 01-01-2027: se entrega el texto nuevo, el anterior aparte (`otra_version`) y el aviso. El art. 15 bis de la Ley 19.496 avisa que queda suprimido desde el 15-10-2027 por la Ley 21.719. La Ley 21.719 ya no dice «versión vigente según la BCN (2024-12-13)»: lleva la fecha de la Ley 21.855 que la modificó, 23-11-2026. Y el enlace de origen de los artículos de la Ley 19.628 y la 20.285 que cambian el 15-10-2027 llevaba la fecha vieja y llegaba a la versión vigente: ahora llega a la del 15-10-2027. Límites: la Ley 18.961 tiene otra versión desde el 18-06-2027 (Ley 21.865), con una veintena de artículos distintos, que el saber no trae y de la que avisa; los diez artículos nuevos se copiaron del visor de la BCN y se comprobaron contra la página con una huella de cada uno; sin revisión de un abogado.
+
+- Herramientas: `buscar`, `buscar_condenas`, `buscar_por_ancla`, `listar_cobertura`, `obtener_ficha`, `ver_articulo`, `ver_cambios`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.38.1 · 2026-12-23
 
 Sin cambios en los textos, las fechas ni la búsqueda respecto de la 0.38.0. La verificación automática que corre antes de cada publicación ahora pregunta por las dos correcciones de la 0.38.0 (la reforma de datos personales que rige desde el 15-10-2027 y la Ley 19.496 en su texto refundido): hasta ahora ninguna prueba en vivo las tocaba, y por eso la versión anterior pasó con esos dos errores. Además, el artículo 54 L de la Ley 19.496 ya no sale rotulado «54 L», con dos espacios.
