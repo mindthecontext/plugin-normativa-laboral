@@ -233,6 +233,8 @@ el artículo ayuda a exponer la tensión, **pero no la resuelve tú**: presénta
 - **Una ley puede estar publicada y no regir**, entera o en parte: `aun_no_rige` y `vigencia_de_la_norma` lo dicen. La Ley 21.719 (datos
   personales) rige desde el 15-10-2027. La Ley 21.735 (pensiones) rige por partes: su artículo 1 dice 8,5 %, y la tasa de hoy va en
   `vigencia_de_la_norma.valor_hoy`. Nunca des la cifra del texto sin mirar ese campo.
+- **Si `buscar` trae `normas_que_lo_regulan`, parte por esa ley** y abre los artículos que indica antes que los dictámenes, que son
+  anteriores a ella. Hoy lo hace con la cotización del empleador para pensiones. Si la pregunta era por otra cosa, sigue con los resultados.
 - **Hay cambios publicados sin fecha fija**, que esperan un reglamento, un traspaso o un informe: van en `cambio_sin_fecha`. Su campo
   `vigencia` dice lo que se comprobó en fuentes oficiales, en la fecha de `comprobado_el`:
   - `no_rige`: da el texto de hoy y di que hay otro publicado y qué falta para que rija.

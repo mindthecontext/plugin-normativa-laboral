@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.44.0 · 2026-12-24
+
+Al buscar por la cotización que paga el empleador para pensiones, el saber dice primero que la regula la Ley 21.735 y cuál es la tasa de hoy: 3,5 % de las remuneraciones imponibles, que sube a 4,25 % el 01-08-2027. Antes entregaba dictámenes de 1996 a 2020 sin avisar que existe esa ley. Ningún pronunciamiento del saber declara aplicarla, así que la respuesta lleva a su artículo 1 y a su artículo cuarto transitorio, que fija las etapas. Los dictámenes siguen en la lista, en el mismo orden.
+
+- Herramientas: `buscar`, `buscar_condenas`, `buscar_por_ancla`, `listar_cobertura`, `obtener_ficha`, `ver_articulo`, `ver_cambios`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.43.0 · 2026-12-23
 
 Corrige las fechas que daba para los artículos 431 y 445 del Código del Trabajo (defensa gratuita y costas): decía que su texto nuevo empezaba el 13-05-2027 en las primeras regiones, y la Ley 21.854, del 13-11-2026, lo cambió al 01-01-2028 en seis regiones y al 01-01-2029 en las demás. Si usaste esas fechas, corrígelas. Dice además si ya rigen los 171 artículos y las cuatro derogaciones que esperaban un hecho sin fecha: se buscó cada hecho en la BCN y en el organismo a cargo, y la respuesta trae la fuente y el día en que se comprobó. No rigen todavía, entre otros, la cuota de 2 % de personas con discapacidad ni la nueva Ley de Adopción. En la educación municipal, que es la mayoría de los casos, el texto depende de la comuna: el saber trae las de los 36 Servicios Locales que ya recibieron los colegios. Cinco artículos ya regían y el saber mostraba el texto anterior: el 6 y el 7 de la Ley 19.553, el 9 del Decreto 35 de 2017 de Educación y el 5 y el 6 de la Ley 18.045; ahora entrega el nuevo y deja el anterior aparte. También encuentra una norma por el nombre completo que él mismo muestra; con la Ley 18.695 respondía que no estaba. Límites: en 24 artículos no se encontró una fuente que confirme si el cambio ya rige, la mayoría de la Ley 18.045, y el saber lo dice y da los dos textos; un hecho posterior al 23-12-2026 no está; y nadie ha revisado esto como abogado.
