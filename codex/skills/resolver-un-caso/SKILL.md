@@ -234,8 +234,14 @@ el artículo ayuda a exponer la tensión, **pero no la resuelve tú**: presénta
 - **Una ley puede estar publicada y no regir**, entera o en parte: `aun_no_rige` y `vigencia_de_la_norma` lo dicen. La Ley 21.719 (datos
   personales) rige desde el 15-10-2027. La Ley 21.735 (pensiones) rige por partes: su artículo 1 dice 8,5 %, y la tasa de hoy va en
   `vigencia_de_la_norma.valor_hoy`. Nunca des la cifra del texto sin mirar ese campo.
-- **Hay cambios publicados sin fecha fija**, que esperan un reglamento, un traspaso o un informe: van en `cambio_sin_fecha`, con la
-  explicación de la BCN. El saber no sabe si ese hecho ya ocurrió. Da el texto de hoy, di que hay otro publicado y de qué depende.
+- **Hay cambios publicados sin fecha fija**, que esperan un reglamento, un traspaso o un informe: van en `cambio_sin_fecha`. Su campo
+  `vigencia` dice lo que se comprobó en fuentes oficiales, en la fecha de `comprobado_el`:
+  - `no_rige`: da el texto de hoy y di que hay otro publicado y qué falta para que rija.
+  - `por_casos`: pregunta el dato que decide antes de elegir un texto. En la educación municipal es la comuna: `comunas_traspasadas` trae
+    las que ya pasaron a un Servicio Local. En las bonificaciones por retiro es el año del cupo.
+  - `sin_confirmar`: da los dos textos y di que no se pudo confirmar cuál rige.
+  - `rige`: el texto nuevo ya va en `texto`, y el anterior en `texto_anterior`.
+  Si la advertencia dice que pudo cambiar desde una fecha, confírmalo en las `fuentes` o dilo.
 - **Las notas de la BCN (`notas_bcn`) no son ley, y dicen lo que el texto no**: que una regla se prorroga, que se aplica sólo a quienes
   ingresaron después de una fecha, que los procedimientos ya iniciados siguen con la norma anterior. Léelas antes de afirmar desde
   cuándo o a quién se aplica un inciso, y cítalas como nota de la BCN. Las que vienen dentro de `cambios_ya_publicados` hablan de ese
